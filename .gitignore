@@ -1,0 +1,26 @@
+# Dependensi dan hasil build
+node_modules/
+dist/
+.vite/
+
+# Data mentah SNAP (unduh ulang dengan: npm run prepare-data)
+data/raw/
+
+# Catatan internal, tidak ikut ke repo
+docs/internal/
+
+# Log
+*.log
+npm-debug.log*
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File rahasia
+.env
+.env.*

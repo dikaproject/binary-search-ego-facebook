@@ -1,0 +1,1034 @@
+{
+  "meta": {
+    "date": "2026-12-19T12:21:49.574Z",
+    "node": "v22.22.2",
+    "cpu": "11th Gen Intel(R) Core(TM) i9-11900H @ 2.50GHz",
+    "cores": 16,
+    "memoryGb": 32,
+    "os": "win32 10.0.26300",
+    "rounds": 7,
+    "seed": 2026,
+    "poolSize": 1024,
+    "dataset": {
+      "nodes": 4039,
+      "edges": 88234,
+      "source": "Stanford SNAP — ego-Facebook (snap.stanford.edu/data/ego-Facebook.html)",
+      "citation": "J. McAuley & J. Leskovec, \"Learning to Discover Social Circles in Ego Networks\", NIPS 2012",
+      "preparedAt": "2026-12-19"
+    }
+  },
+  "results": {
+    "edges": [
+      {
+        "n": 1,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 12.98,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 21.63,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 18.06,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 26.37,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 24.51,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 45.44,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 20,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 29.78,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 53.56,
+        "comparisons": 2.93
+      },
+      {
+        "n": 10,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 83.05,
+        "comparisons": 2.93
+      },
+      {
+        "n": 10,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 82.85,
+        "comparisons": 4
+      },
+      {
+        "n": 10,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 121.33,
+        "comparisons": 4
+      },
+      {
+        "n": 20,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 19.31,
+        "comparisons": 1
+      },
+      {
+        "n": 20,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 30.29,
+        "comparisons": 1
+      },
+      {
+        "n": 20,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 71.82,
+        "comparisons": 3.69
+      },
+      {
+        "n": 20,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 108.48,
+        "comparisons": 3.69
+      },
+      {
+        "n": 20,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 98.18,
+        "comparisons": 5
+      },
+      {
+        "n": 20,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 147.27,
+        "comparisons": 5
+      },
+      {
+        "n": 50,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 19.89,
+        "comparisons": 1
+      },
+      {
+        "n": 50,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 30.46,
+        "comparisons": 1
+      },
+      {
+        "n": 50,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 105.02,
+        "comparisons": 4.88
+      },
+      {
+        "n": 50,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 150.11,
+        "comparisons": 4.88
+      },
+      {
+        "n": 50,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 127.66,
+        "comparisons": 6
+      },
+      {
+        "n": 50,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 184.83,
+        "comparisons": 6
+      },
+      {
+        "n": 100,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 19.74,
+        "comparisons": 1
+      },
+      {
+        "n": 100,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 30.53,
+        "comparisons": 1
+      },
+      {
+        "n": 100,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 127.94,
+        "comparisons": 5.83
+      },
+      {
+        "n": 100,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 182.87,
+        "comparisons": 5.83
+      },
+      {
+        "n": 100,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 159.37,
+        "comparisons": 7
+      },
+      {
+        "n": 100,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 227.58,
+        "comparisons": 7
+      },
+      {
+        "n": 200,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 19.42,
+        "comparisons": 1
+      },
+      {
+        "n": 200,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 30.33,
+        "comparisons": 1
+      },
+      {
+        "n": 200,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 152.75,
+        "comparisons": 6.79
+      },
+      {
+        "n": 200,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 217.26,
+        "comparisons": 6.79
+      },
+      {
+        "n": 200,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 183.91,
+        "comparisons": 8
+      },
+      {
+        "n": 200,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 266.6,
+        "comparisons": 8
+      },
+      {
+        "n": 500,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 19.62,
+        "comparisons": 1
+      },
+      {
+        "n": 500,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 30.36,
+        "comparisons": 1
+      },
+      {
+        "n": 500,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 221.51,
+        "comparisons": 8.04
+      },
+      {
+        "n": 500,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 283.73,
+        "comparisons": 8.04
+      },
+      {
+        "n": 500,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 247.03,
+        "comparisons": 9
+      },
+      {
+        "n": 500,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 324.82,
+        "comparisons": 9
+      },
+      {
+        "n": 1000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 31.79,
+        "comparisons": 1
+      },
+      {
+        "n": 1000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.65,
+        "comparisons": 1
+      },
+      {
+        "n": 1000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 254.69,
+        "comparisons": 9.08
+      },
+      {
+        "n": 1000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 327.29,
+        "comparisons": 9.08
+      },
+      {
+        "n": 1000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 292.27,
+        "comparisons": 10
+      },
+      {
+        "n": 1000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 382.68,
+        "comparisons": 10
+      },
+      {
+        "n": 2000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 30.22,
+        "comparisons": 1
+      },
+      {
+        "n": 2000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.67,
+        "comparisons": 1
+      },
+      {
+        "n": 2000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 281.37,
+        "comparisons": 10.01
+      },
+      {
+        "n": 2000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 375.09,
+        "comparisons": 10.01
+      },
+      {
+        "n": 2000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 322.78,
+        "comparisons": 11
+      },
+      {
+        "n": 2000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 430.76,
+        "comparisons": 11
+      },
+      {
+        "n": 5000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.85,
+        "comparisons": 1
+      },
+      {
+        "n": 5000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 43.13,
+        "comparisons": 1
+      },
+      {
+        "n": 5000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 347.13,
+        "comparisons": 11.43
+      },
+      {
+        "n": 5000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 458.99,
+        "comparisons": 11.43
+      },
+      {
+        "n": 5000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 387.2,
+        "comparisons": 13
+      },
+      {
+        "n": 5000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 511.34,
+        "comparisons": 13
+      },
+      {
+        "n": 10000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 30.76,
+        "comparisons": 1
+      },
+      {
+        "n": 10000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 39.08,
+        "comparisons": 1
+      },
+      {
+        "n": 10000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 386.8,
+        "comparisons": 12.36
+      },
+      {
+        "n": 10000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 505.08,
+        "comparisons": 12.36
+      },
+      {
+        "n": 10000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 438.75,
+        "comparisons": 14
+      },
+      {
+        "n": 10000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 570.92,
+        "comparisons": 14
+      },
+      {
+        "n": 20000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 30.36,
+        "comparisons": 1
+      },
+      {
+        "n": 20000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 40.37,
+        "comparisons": 1
+      },
+      {
+        "n": 20000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 433.63,
+        "comparisons": 13.39
+      },
+      {
+        "n": 20000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 560.04,
+        "comparisons": 13.39
+      },
+      {
+        "n": 20000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 540.93,
+        "comparisons": 15
+      },
+      {
+        "n": 20000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 699.19,
+        "comparisons": 15
+      },
+      {
+        "n": 50000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 31.63,
+        "comparisons": 1
+      },
+      {
+        "n": 50000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 41.93,
+        "comparisons": 1
+      },
+      {
+        "n": 50000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 498.99,
+        "comparisons": 14.74
+      },
+      {
+        "n": 50000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 646.87,
+        "comparisons": 14.74
+      },
+      {
+        "n": 50000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 637.04,
+        "comparisons": 16
+      },
+      {
+        "n": 50000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 812.29,
+        "comparisons": 16
+      },
+      {
+        "n": 88234,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.46,
+        "comparisons": 1
+      },
+      {
+        "n": 88234,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 40.09,
+        "comparisons": 1
+      },
+      {
+        "n": 88234,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 581.75,
+        "comparisons": 15.51
+      },
+      {
+        "n": 88234,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 735.88,
+        "comparisons": 15.51
+      },
+      {
+        "n": 88234,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 690.82,
+        "comparisons": 17
+      },
+      {
+        "n": 88234,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 869.95,
+        "comparisons": 17
+      }
+    ],
+    "byId": [
+      {
+        "n": 1,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 28.58,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.57,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 26.96,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.18,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 32.13,
+        "comparisons": 1
+      },
+      {
+        "n": 1,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 47.89,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.14,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.6,
+        "comparisons": 1
+      },
+      {
+        "n": 10,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 70.77,
+        "comparisons": 2.93
+      },
+      {
+        "n": 10,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 98.9,
+        "comparisons": 2.93
+      },
+      {
+        "n": 10,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 94.62,
+        "comparisons": 4
+      },
+      {
+        "n": 10,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 131.15,
+        "comparisons": 4
+      },
+      {
+        "n": 20,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 30.93,
+        "comparisons": 1
+      },
+      {
+        "n": 20,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.74,
+        "comparisons": 1
+      },
+      {
+        "n": 20,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 84.15,
+        "comparisons": 3.69
+      },
+      {
+        "n": 20,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 119.63,
+        "comparisons": 3.69
+      },
+      {
+        "n": 20,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 114.34,
+        "comparisons": 5
+      },
+      {
+        "n": 20,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 151.57,
+        "comparisons": 5
+      },
+      {
+        "n": 50,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 31.03,
+        "comparisons": 1
+      },
+      {
+        "n": 50,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 39.16,
+        "comparisons": 1
+      },
+      {
+        "n": 50,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 109.26,
+        "comparisons": 4.88
+      },
+      {
+        "n": 50,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 156.11,
+        "comparisons": 4.88
+      },
+      {
+        "n": 50,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 138.51,
+        "comparisons": 6
+      },
+      {
+        "n": 50,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 186.51,
+        "comparisons": 6
+      },
+      {
+        "n": 100,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.81,
+        "comparisons": 1
+      },
+      {
+        "n": 100,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.45,
+        "comparisons": 1
+      },
+      {
+        "n": 100,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 131.79,
+        "comparisons": 5.83
+      },
+      {
+        "n": 100,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 189.98,
+        "comparisons": 5.83
+      },
+      {
+        "n": 100,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 173.99,
+        "comparisons": 7
+      },
+      {
+        "n": 100,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 223.34,
+        "comparisons": 7
+      },
+      {
+        "n": 200,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.27,
+        "comparisons": 1
+      },
+      {
+        "n": 200,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.91,
+        "comparisons": 1
+      },
+      {
+        "n": 200,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 153.9,
+        "comparisons": 6.79
+      },
+      {
+        "n": 200,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 218.94,
+        "comparisons": 6.79
+      },
+      {
+        "n": 200,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 190.17,
+        "comparisons": 8
+      },
+      {
+        "n": 200,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 264.93,
+        "comparisons": 8
+      },
+      {
+        "n": 500,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.86,
+        "comparisons": 1
+      },
+      {
+        "n": 500,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 39.21,
+        "comparisons": 1
+      },
+      {
+        "n": 500,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 193.42,
+        "comparisons": 8.04
+      },
+      {
+        "n": 500,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 255.63,
+        "comparisons": 8.04
+      },
+      {
+        "n": 500,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 215.99,
+        "comparisons": 9
+      },
+      {
+        "n": 500,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 292.6,
+        "comparisons": 9
+      },
+      {
+        "n": 1000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.62,
+        "comparisons": 1
+      },
+      {
+        "n": 1000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.65,
+        "comparisons": 1
+      },
+      {
+        "n": 1000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 210.14,
+        "comparisons": 9.08
+      },
+      {
+        "n": 1000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 288.83,
+        "comparisons": 9.08
+      },
+      {
+        "n": 1000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 237.38,
+        "comparisons": 10
+      },
+      {
+        "n": 1000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 325.25,
+        "comparisons": 10
+      },
+      {
+        "n": 2000,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 29.77,
+        "comparisons": 1
+      },
+      {
+        "n": 2000,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 38.57,
+        "comparisons": 1
+      },
+      {
+        "n": 2000,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 235.04,
+        "comparisons": 10.01
+      },
+      {
+        "n": 2000,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 314.4,
+        "comparisons": 10.01
+      },
+      {
+        "n": 2000,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 264.14,
+        "comparisons": 11
+      },
+      {
+        "n": 2000,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 345.39,
+        "comparisons": 11
+      },
+      {
+        "n": 4039,
+        "scenario": "best",
+        "algorithm": "iterative",
+        "nsPerSearch": 34.22,
+        "comparisons": 1
+      },
+      {
+        "n": 4039,
+        "scenario": "best",
+        "algorithm": "recursive",
+        "nsPerSearch": 40.52,
+        "comparisons": 1
+      },
+      {
+        "n": 4039,
+        "scenario": "average",
+        "algorithm": "iterative",
+        "nsPerSearch": 267.76,
+        "comparisons": 10.88
+      },
+      {
+        "n": 4039,
+        "scenario": "average",
+        "algorithm": "recursive",
+        "nsPerSearch": 350.44,
+        "comparisons": 10.88
+      },
+      {
+        "n": 4039,
+        "scenario": "worst",
+        "algorithm": "iterative",
+        "nsPerSearch": 299.28,
+        "comparisons": 12
+      },
+      {
+        "n": 4039,
+        "scenario": "worst",
+        "algorithm": "recursive",
+        "nsPerSearch": 388.02,
+        "comparisons": 12
+      }
+    ]
+  }
+}

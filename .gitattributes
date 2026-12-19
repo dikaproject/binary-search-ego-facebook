@@ -1,0 +1,9 @@
+# Akhiran baris konsisten (LF) untuk semua anggota, apa pun OS-nya
+* text=auto eol=lf
+
+# File biner
+*.pdf binary
+*.png binary
+*.gz binary
+*.woff binary
+*.woff2 binary

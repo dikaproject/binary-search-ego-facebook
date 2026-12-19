@@ -1,0 +1,308 @@
+/* Poster A3 portrait (297 × 420 mm). Ganti --w dan --h untuk ukuran lain, lalu sesuaikan @page. */
+@page {
+  size: 297mm 420mm;
+  margin: 0;
+}
+
+:root {
+  --w: 297mm;
+  --h: 420mm;
+  --pad: 10mm;
+  --gap: 4mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: #000;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.poster {
+  width: var(--w);
+  height: var(--h);
+  margin: 0 auto;
+  padding: var(--pad);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 8pt;
+  line-height: 1.45;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+  overflow: hidden;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+.muted {
+  color: var(--text-muted);
+}
+
+/* ---------- Header ---------- */
+.poster-head {
+  display: grid;
+  grid-template-columns: 1fr 64mm;
+  gap: 10mm;
+  align-items: end;
+  padding-bottom: 4.5mm;
+  border-bottom: 1px solid var(--border-strong);
+}
+.kicker {
+  margin: 0 0 3mm;
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  color: var(--text-subtle);
+}
+.poster-head h1 {
+  margin: 0;
+  font-size: 20pt;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  font-weight: 700;
+}
+.poster-head .sub {
+  margin: 3mm 0 0;
+  color: var(--text-muted);
+  font-size: 10pt;
+}
+.team .label {
+  margin: 0 0 2mm;
+  font-size: 8pt;
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+}
+.team ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1.2mm;
+}
+.team li {
+  display: flex;
+  justify-content: space-between;
+  gap: 4mm;
+  font-size: 9pt;
+  font-weight: 500;
+}
+.team .nim {
+  color: var(--text-subtle);
+  font-size: 8pt;
+}
+
+/* ---------- Blocks ---------- */
+.row {
+  display: grid;
+  gap: var(--gap);
+}
+.cols-2 {
+  grid-template-columns: 1fr 1fr;
+}
+.cols-3 {
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 3mm;
+  padding: 4mm 4.5mm;
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  min-width: 0;
+}
+.block h2 {
+  margin: 0 0 1mm;
+  font-size: 11pt;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  display: flex;
+  align-items: baseline;
+  gap: 2.5mm;
+}
+.block h2 .num {
+  font-family: var(--font-mono);
+  font-size: 8pt;
+  font-weight: 500;
+  color: var(--text-subtle);
+}
+.block p {
+  margin: 0;
+}
+.block ul,
+.block ol {
+  margin: 0;
+  padding-left: 4mm;
+  display: grid;
+  gap: 1mm;
+}
+.block strong {
+  font-weight: 650;
+}
+.note {
+  color: var(--text-muted);
+  font-size: 8pt;
+}
+
+.math {
+  background: var(--surface-2);
+  border-radius: 2mm;
+  padding: 1mm 2mm;
+  overflow: hidden;
+}
+.math .katex-display {
+  margin: 0.8mm 0;
+}
+.math .katex {
+  font-size: 1em;
+}
+
+.steps {
+  margin: 0;
+  padding: 2.5mm 4mm;
+  list-style: none;
+  counter-reset: step;
+  background: var(--surface-2);
+  border-radius: 2mm;
+  border-left: 2px solid var(--border-strong);
+  display: grid;
+  gap: 1mm;
+}
+.steps.iter {
+  border-left-color: var(--iter);
+}
+.steps.rec {
+  border-left-color: var(--rec);
+}
+.steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 4mm 1fr;
+}
+.steps li::before {
+  content: counter(step);
+  font-family: var(--font-mono);
+  font-size: 7.4pt;
+  color: var(--text-subtle);
+  padding-top: 0.3mm;
+}
+
+/* ---------- Results ---------- */
+.chart-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  gap: 4mm;
+}
+figure {
+  margin: 0;
+  display: grid;
+  gap: 1.5mm;
+}
+figcaption {
+  font-size: 7.6pt;
+  color: var(--text-muted);
+}
+.chart {
+  position: relative;
+  height: 46mm;
+}
+.kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4mm;
+  margin-top: 1mm;
+}
+.kpi {
+  border-top: 1px solid var(--border-strong);
+  padding-top: 2mm;
+  display: grid;
+  gap: 0.5mm;
+}
+.kpi strong {
+  font-size: 13pt;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.kpi span {
+  font-size: 7.6pt;
+  color: var(--text-muted);
+}
+
+/* ---------- Tables ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 8pt;
+  font-variant-numeric: tabular-nums;
+}
+th,
+td {
+  padding: 0.9mm 2mm;
+  text-align: right;
+  border-bottom: 1px solid var(--border);
+}
+th:first-child,
+td:first-child {
+  text-align: left;
+}
+th {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: 7.4pt;
+}
+thead tr:first-child th[colspan] {
+  text-align: center;
+}
+td.i,
+th.i {
+  color: var(--iter-text);
+}
+td.r,
+th.r {
+  color: var(--rec-text);
+}
+table.cx {
+  margin-top: 2mm;
+}
+table.cx td,
+table.cx th {
+  text-align: left;
+}
+
+.refs {
+  font-size: 7.8pt;
+  color: var(--text-muted);
+}
+
+.poster-foot {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 6mm;
+  padding-top: 3mm;
+  border-top: 1px solid var(--border);
+  font-size: 7.2pt;
+  color: var(--text-subtle);
+  font-family: var(--font-mono);
+}
+
+@media screen {
+  body {
+    padding: 10mm 0;
+  }
+}
+@media print {
+  body {
+    padding: 0;
+  }
+}

@@ -1,0 +1,83 @@
+/* Design tokens — satu sumber warna, jarak, dan tipografi untuk aplikasi dan poster.
+   Default: tema gelap pekat. Tanpa gradien; aksen hanya untuk membedakan algoritma. */
+:root,
+[data-theme='dark'] {
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Code', Consolas, monospace;
+
+  --bg: #09090b;
+  --surface: #111113;
+  --surface-2: #18181b;
+  --surface-3: #232327;
+  --border: #1f1f23;
+  --border-strong: #2e2e33;
+  --text: #ededef;
+  --text-muted: #a1a1aa;
+  --text-subtle: #71717a;
+
+  /* Warna tetap per algoritma (dipakai di tombol, tabel, grafik, dan poster) */
+  --iter: #7aa2f7;
+  --iter-soft: rgb(122 162 247 / 0.1);
+  --iter-text: #9db9f9;
+  --rec: #e0a458;
+  --rec-soft: rgb(224 164 88 / 0.1);
+  --rec-text: #e8bb80;
+
+  --success: #6cc08b;
+  --success-soft: rgb(108 192 139 / 0.1);
+  --danger: #e5707a;
+  --danger-soft: rgb(229 112 122 / 0.1);
+  --warning: #d9b25f;
+  --warning-soft: rgb(217 178 95 / 0.1);
+  --focus: #7aa2f7;
+
+  --radius-sm: 6px;
+  --radius: 8px;
+  --radius-lg: 10px;
+  --radius-pill: 999px;
+
+  --shadow-sm: none;
+  --shadow: none;
+  --shadow-lg: 0 12px 32px -12px rgb(0 0 0 / 0.7);
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --content-width: 1160px;
+  --header-height: 56px;
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  --bg: #fafafa;
+  --surface: #ffffff;
+  --surface-2: #f4f4f5;
+  --surface-3: #e9e9ec;
+  --border: #e4e4e7;
+  --border-strong: #d4d4d8;
+  --text: #18181b;
+  --text-muted: #52525b;
+  --text-subtle: #8a8a93;
+
+  --iter: #3b63c9;
+  --iter-soft: rgb(59 99 201 / 0.08);
+  --iter-text: #2f52a8;
+  --rec: #b7741f;
+  --rec-soft: rgb(183 116 31 / 0.09);
+  --rec-text: #94600f;
+
+  --success: #2f8a55;
+  --success-soft: rgb(47 138 85 / 0.09);
+  --danger: #c2414d;
+  --danger-soft: rgb(194 65 77 / 0.08);
+  --warning: #96690f;
+  --warning-soft: rgb(150 105 15 / 0.09);
+  --focus: #3b63c9;
+  color-scheme: light;
+}
