@@ -32,6 +32,17 @@ export function formatDuration(ns) {
  * @returns {number | null}
  */
 export function percentSlower(iterativeNs, recursiveNs) {
-  // Sementara: tabel menampilkan "—".
-  return null;
+    if (
+        typeof iterativeNs !== "number" ||
+        typeof recursiveNs !== "number" ||
+        !Number.isFinite(iterativeNs) ||
+        !Number.isFinite(recursiveNs) ||
+        iterativeNs <= 0
+    ) {
+        return null;
+    }
+
+    const percentage = ((recursiveNs - iterativeNs) / iterativeNs) * 100;
+
+    return Math.round(percentage * 10) / 10;
 }
